@@ -446,7 +446,7 @@ footer.end{max-width:1180px;margin:0 auto;padding:0 24px 48px;font-size:13px;col
     <p>На странице входа есть блок <span class="ui">Войти с помощью</span> с кнопками Яндекса и VK (рис. 4). Если аккаунта KPD у вас ещё нет, он создастся сам при первом входе. Если аккаунт с той же почтой уже есть, вход через Яндекс откроет его.</p>
   </div>
   <div class="note tip"><strong class="lbl">Совет</strong>
-    <p>Чтобы вход через VK попадал в ваш существующий аккаунт, а не создавал новый, сначала подтвердите почту в профиле (раздел 3). Почта в VK должна совпадать с почтой аккаунта KPD.</p>
+    <p>Чтобы вход через VK попадал в ваш существующий аккаунт, а не создавал новый, сначала убедитесь, что вы вошли в свой аккаунт KPD (раздел 3). Почта в VK должна совпадать с почтой аккаунта KPD.</p>
   </div>
 </section>
 
@@ -561,13 +561,13 @@ footer.end{max-width:1180px;margin:0 auto;padding:0 24px 48px;font-size:13px;col
   <h3>Профиль</h3>
   <div class="prose"><p>Нажмите на своё имя внизу меню. Справа откроется панель профиля с тремя вкладками: <span class="ui">Основные данные</span>, <span class="ui">Управление аккаунтом</span> и <span class="ui">Оповещения</span>. После правок нажмите <span class="ui">Сохранить</span> внизу панели.</p></div>
 
-  <h3>Подтверждение почты и телефона</h3>
+  <h3>Подтверждение телефона</h3>
+  <div class="prose"><p>Почту подтверждать в профиле не нужно: она уже подтверждена при регистрации (или при входе через Яндекс или VK). Подтверждения может потребовать только телефон, если вы его указали.</p></div>
   <ol class="steps">
-    <li>Во вкладке <span class="ui">Основные данные</span> под полем <b>Email</b> или <b>Телефон</b> может быть надпись «Требуется подтверждение…». Нажмите рядом <span class="ui">Подтвердить</span> (рис. 7).</li>
-    <li>Придёт код: для почты — письмом, для телефона — сообщением. Введите его в открывшемся окне (рис. 8).</li>
-    <li>Под полем появится <span class="ui">Почта подтверждена</span> или <span class="ui">Номер телефона подтвержден</span>.</li>
+    <li>Во вкладке <span class="ui">Основные данные</span> под полем <b>Телефон</b> может быть надпись «Требуется подтверждение номера телефона». Нажмите рядом <span class="ui">Подтвердить</span> (рис. 7).</li>
+    <li>Придёт сообщение с кодом. Введите его в открывшемся окне (рис. 8).</li>
+    <li>Под полем появится <span class="ui">Номер телефона подтвержден</span>.</li>
   </ol>
-  <div class="note important"><strong class="lbl">Важно</strong><p>Подтвердите почту сразу. Без подтверждённой почты не придёт код для удаления аккаунта, а вход через VK может создать отдельный аккаунт.</p></div>
 
   <div class="pair">
   <figure>
@@ -582,24 +582,24 @@ footer.end{max-width:1180px;margin:0 auto;padding:0 24px 48px;font-size:13px;col
             <div class="fi"><label>Имя</label><div class="inp">Анна</div></div>
           </div>
           <div class="fi"><label>Телефон</label><div class="inp">+7 900 000-00-00</div><div class="warn">⚠ Требуется подтверждение номера телефона <span class="a-btn" style="padding:1px 10px">Подтвердить</span></div></div>
-          <div class="fi"><label>Email</label><div class="inp">✉ anna.smirnova@example.ru</div><div class="ok">✓ Почта подтверждена</div></div>
+          <div class="fi"><label>Email</label><div class="inp">✉ anna.smirnova@example.ru</div></div>
         </div>
         <div class="df"><span class="a-btn pri lg">Сохранить</span><span class="a-btn lg">Отменить</span></div>
       </div></div>
     </div>
-    <figcaption><b>Рис. 7.</b> Вкладка «Основные данные»: почта уже подтверждена, телефон ещё нет.</figcaption>
+    <figcaption><b>Рис. 7.</b> Вкладка «Основные данные»: у почты нет кнопки подтверждения, телефон ещё не подтверждён.</figcaption>
   </figure>
   <figure>
     <div class="win"><div class="bar"><i></i><i></i><i></i><span>konstruktorpd.ru/lk</span></div>
       <div class="app" style="min-height:300px;display:grid;place-items:center;padding:16px"><div class="modal">
-        <h6><span class="qi b">!</span>Подтверждение почтового адреса</h6>
-        <p>Введите код из сообщения, которое отправлено вам на почту</p>
+        <h6><span class="qi b">!</span>Подтверждение номера телефона</h6>
+        <p>Введите код из сообщения, которое отправлено на ваш номер</p>
         <div class="fi"><div class="inp">0000</div></div>
         <span class="a-link" style="font-size:12px">Заново отправить код через 37 секунд</span>
         <div class="ft"><span class="a-btn">Отмена</span><span class="a-btn pri">OK</span></div>
       </div></div>
     </div>
-    <figcaption><b>Рис. 8.</b> Окно ввода кода подтверждения.</figcaption>
+    <figcaption><b>Рис. 8.</b> Окно ввода кода для подтверждения телефона.</figcaption>
   </figure>
   </div>
 </section>
@@ -925,7 +925,7 @@ footer.end{max-width:1180px;margin:0 auto;padding:0 24px 48px;font-size:13px;col
   <ol class="steps">
     <li>Откройте профиль, вкладку <span class="ui">Управление аккаунтом</span>, и в блоке «Удаление аккаунта» нажмите <span class="ui">Удалить аккаунт</span> (рис. 14).</li>
     <li>Прочитайте, что произойдёт, и нажмите <span class="ui">Далее</span> (рис. 22).</li>
-    <li>Подтвердите удаление кодом из письма: он придёт на подтверждённую почту. Если почта не подтверждена, окно попросит ввести пароль от аккаунта.</li>
+    <li>Подтвердите удаление кодом из письма: он придёт на почту аккаунта.</li>
     <li>Нажмите <span class="ui">Удалить аккаунт</span>. Появится окно <span class="ui">Аккаунт удаляется</span> с датой удаления (рис. 23). Вы сразу выйдете из аккаунта на всех устройствах.</li>
   </ol>
   <div class="pair">
