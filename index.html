@@ -45,18 +45,18 @@ p{margin:0 0 .9em}
 .cover .lead{font-size:clamp(17px,1.6vw,19px);max-width:60ch;color:var(--ink-2);margin:18px 0 0}
 
 /* Маршрут клиента — главный образ обложки */
-.route{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(10,1fr);position:relative;counter-reset:r}
-.route::before{content:"";position:absolute;left:4%;right:4%;top:21px;height:3px;background:linear-gradient(90deg,var(--yellow) 0 63%,var(--orange) 63% 74%,var(--ink) 74% 100%);border-radius:3px}
+.route{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(9,1fr);position:relative;counter-reset:r}
+.route::before{content:"";position:absolute;left:4%;right:4%;top:21px;height:3px;background:linear-gradient(90deg,var(--yellow) 0 66%,var(--orange) 66% 78%,var(--ink) 78% 100%);border-radius:3px}
 .route li{position:relative;text-align:center;padding:0 4px}
 .route a{display:flex;flex-direction:column;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
 .route .n{width:45px;height:45px;border-radius:50%;background:var(--paper);border:3px solid var(--yellow);display:grid;place-items:center;font-weight:600;font-size:17px;position:relative;transition:background .15s}
-.route li:nth-child(7) .n{border-color:var(--orange)}
-.route li:nth-child(n+8) .n{border-color:var(--ink)}
+.route li:nth-child(6) .n{border-color:var(--orange)}
+.route li:nth-child(n+7) .n{border-color:var(--ink)}
 .route a:hover .n{background:var(--mist)}
 .route .t{font-size:13.5px;line-height:1.3;max-width:13ch}
 @media (max-width:900px){
   .route{grid-template-columns:1fr;gap:0;max-width:420px}
-  .route::before{left:21px;right:auto;top:20px;bottom:20px;width:3px;height:auto;background:linear-gradient(180deg,var(--yellow) 0 63%,var(--orange) 63% 74%,var(--ink) 74% 100%)}
+  .route::before{left:21px;right:auto;top:20px;bottom:20px;width:3px;height:auto;background:linear-gradient(180deg,var(--yellow) 0 66%,var(--orange) 66% 78%,var(--ink) 78% 100%)}
   .route a{flex-direction:row;text-align:left;gap:14px;padding:5px 0}
   .route .t{max-width:none;font-size:15px}
 }
@@ -327,20 +327,6 @@ footer.end{max-width:1180px;margin:0 auto;padding:0 24px 48px;font-size:13px;col
   a{color:inherit;text-decoration:none}
   footer.end{padding:0}
 }
-
-/* Схемы «Работа с KPD ПРОЕКТ» */
-.flow{width:100%;overflow-x:auto}
-.flow svg{display:block;width:100%;min-width:760px;height:auto}
-.kf-nm{font-family:"Manrope",system-ui,sans-serif;font-size:13px;font-weight:600;fill:#343446}
-.kf-sb{font-family:"Manrope",system-ui,sans-serif;font-size:11px;font-weight:400;fill:#5C5C72}
-.kf-al,.kf-aa{font-family:"Manrope",system-ui,sans-serif;font-size:9.5px;font-weight:700;letter-spacing:.06em;fill:#5C5C72}
-.kf-aa{fill:#2E69FF}
-.kf-ln{font-family:"Manrope",system-ui,sans-serif;font-size:10px;font-weight:700;letter-spacing:.12em;fill:#343446}
-.kf-ey{font-family:"Manrope",system-ui,sans-serif;font-size:10px;font-weight:600;letter-spacing:.16em;fill:#5C5C72}
-.kf-tt{font-family:"Manrope",system-ui,sans-serif;font-size:26px;font-weight:500;letter-spacing:-.02em;fill:#343446}
-.kf-no{font-family:"Manrope",system-ui,sans-serif;font-size:12px;font-weight:700;fill:#343446}
-.kf-co{font-family:"Manrope",system-ui,sans-serif;font-size:11.5px;font-style:italic;fill:#5C5C72}
-@media print{.flow{overflow:visible}.flow svg{min-width:0}}
 </style>
 </head>
 <body>
@@ -360,12 +346,11 @@ footer.end{max-width:1180px;margin:0 auto;padding:0 24px 48px;font-size:13px;col
       <li><a href="#login"><span class="n">2</span><span class="t">Вход и пароль</span></a></li>
       <li><a href="#cabinet"><span class="n">3</span><span class="t">Кабинет и профиль</span></a></li>
       <li><a href="#tariffs"><span class="n">4</span><span class="t">Тариф и оплата</span></a></li>
-      <li><a href="#project"><span class="n">5</span><span class="t">Работа с проектом</span></a></li>
-      <li><a href="#password"><span class="n">6</span><span class="t">Смена пароля</span></a></li>
-      <li><a href="#rabochka"><span class="n">7</span><span class="t">KPD Рабочка</span></a></li>
-      <li><a href="#devices"><span class="n">8</span><span class="t">Устройства и объекты</span></a></li>
-      <li><a href="#delete"><span class="n">9</span><span class="t">Удаление аккаунта</span></a></li>
-      <li><a href="#faq"><span class="n">10</span><span class="t">Вопросы и поддержка</span></a></li>
+      <li><a href="#password"><span class="n">5</span><span class="t">Смена пароля</span></a></li>
+      <li><a href="#rabochka"><span class="n">6</span><span class="t">KPD Рабочка</span></a></li>
+      <li><a href="#devices"><span class="n">7</span><span class="t">Устройства и объекты</span></a></li>
+      <li><a href="#delete"><span class="n">8</span><span class="t">Удаление аккаунта</span></a></li>
+      <li><a href="#faq"><span class="n">9</span><span class="t">Вопросы и поддержка</span></a></li>
     </ol>
   </div>
 </header>
@@ -378,7 +363,6 @@ footer.end{max-width:1180px;margin:0 auto;padding:0 24px 48px;font-size:13px;col
     <li><a href="#login">Вход и восстановление пароля</a></li>
     <li><a href="#cabinet">Личный кабинет и профиль</a></li>
     <li><a href="#tariffs">Тарифы и оплата картой</a></li>
-    <li><a href="#project">Работа с KPD ПРОЕКТ</a></li>
     <li><a href="#password">Смена пароля</a></li>
     <li><a href="#rabochka">Переход в KPD Рабочку</a></li>
     <li><a href="#devices">Выход со всех устройств и передача объектов</a></li>
@@ -523,7 +507,7 @@ footer.end{max-width:1180px;margin:0 auto;padding:0 24px 48px;font-size:13px;col
     </div>
     <figcaption><b>Рис. 5.</b> Первый и последний шаги восстановления пароля. Между ними — ввод кода из письма, как на рис. 3.</figcaption>
   </figure>
-  <div class="note tip"><strong class="lbl">Совет</strong><p>Письмо с кодом не пришло? Проверьте папку «Спам» и правильность адреса. Если доступа к почте больше нет, напишите в поддержку (раздел 10).</p></div>
+  <div class="note tip"><strong class="lbl">Совет</strong><p>Письмо с кодом не пришло? Проверьте папку «Спам» и правильность адреса. Если доступа к почте больше нет, напишите в поддержку (раздел 9).</p></div>
 </section>
 
 <!-- ================= 3 ================= -->
@@ -532,10 +516,10 @@ footer.end{max-width:1180px;margin:0 auto;padding:0 24px 48px;font-size:13px;col
   <div class="prose">
     <p>После входа открывается личный кабинет KPD ПРОЕКТ (konstruktorpd.ru/lk). Слева меню (рис. 6):</p>
     <ul>
-      <li><b>Объекты строительства</b> — список ваших объектов (как создать объект — в разделе 5). Вкладки <span class="ui">Все</span>, <span class="ui">Мои объекты</span>, <span class="ui">Где участвую</span> и <span class="ui">Приглашения</span>.</li>
+      <li><b>Объекты строительства</b> — список ваших объектов. Вкладки <span class="ui">Все</span>, <span class="ui">Мои объекты</span>, <span class="ui">Где участвую</span> и <span class="ui">Приглашения</span>.</li>
       <li><b>Мой тариф</b> — подписка, оплата и дополнительные опции (раздел 4).</li>
       <li><b>Сервис поиска</b> — поиск заказчиков, ГИП и инженеров.</li>
-      <li><b>KPD сервисы</b> — переход в KPD Рабочку (раздел 7).</li>
+      <li><b>KPD сервисы</b> — переход в KPD Рабочку (раздел 6).</li>
       <li>Внизу: ваша проектная организация, <b>ваше имя</b> (открывает профиль) и <b>Выход</b>.</li>
     </ul>
     <p>Новый объект создаётся кнопкой <span class="ui">Создать объект</span>. С первым объектом включается бесплатный пробный период, его срок виден в разделе «Мой тариф».</p>
@@ -754,259 +738,8 @@ footer.end{max-width:1180px;margin:0 auto;padding:0 24px 48px;font-size:13px;col
 </section>
 
 <!-- ================= 5 ================= -->
-<section class="chapter" id="project">
-  <div class="chapter-head"><span class="chapter-num">5</span><h2>Работа с KPD ПРОЕКТ</h2></div>
-  <div class="prose">
-    <p>Объект — это ваш проект в KPD ПРОЕКТ: в нём живут исходные данные, разделы проектной документации и команда. Ниже три схемы: как создать объект, как его настроить и как загрузить исходные данные. Цифры в жёлтых кружках — шаги по порядку, жёлтой рамкой выделен главный шаг схемы.</p>
-  </div>
-
-  <h3>Создать объект</h3>
-  <figure>
-    <div class="flow"><svg class="kf" viewBox="0 0 760 788" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="kpd-flow-1-object-title kpd-flow-1-object-desc">
-<title id="kpd-flow-1-object-title">Создание объекта в KPD ПРОЕКТ</title>
-<desc id="kpd-flow-1-object-desc">Как создать объект: проверка тарифа, кнопка «Создать объект», форма «Данные об объекте», проверка обязательных полей и лимита тарифа, возврат в список объектов.</desc>
-<defs>
-<marker id="kpd-flow-1-object-a" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#5C5C72"/></marker>
-<marker id="kpd-flow-1-object-aa" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2E69FF"/></marker>
-</defs>
-<rect width="760" height="788" fill="#FFFFFF"/>
-<path d="M 220,132 L 220,152" fill="none" stroke="#5C5C72" stroke-width="1.2" marker-end="url(#kpd-flow-1-object-a)"/>
-<path d="M 340,196 L 456,196" fill="none" stroke="#5C5C72" stroke-width="1.2" marker-end="url(#kpd-flow-1-object-a)"/>
-<path d="M 588,164 L 588,120 Q 588,112 580,112 L 380,112" fill="none" stroke="#5C5C72" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#kpd-flow-1-object-a)"/>
-<path d="M 220,240 L 220,272" fill="none" stroke="#2E69FF" stroke-width="1.6" marker-end="url(#kpd-flow-1-object-aa)"/>
-<path d="M 220,336 L 220,368" fill="none" stroke="#2E69FF" stroke-width="1.6" marker-end="url(#kpd-flow-1-object-aa)"/>
-<path d="M 220,500 L 220,532" fill="none" stroke="#2E69FF" stroke-width="1.6" marker-end="url(#kpd-flow-1-object-aa)"/>
-<path d="M 370,580 L 456,580" fill="none" stroke="#5C5C72" stroke-width="1.2" marker-end="url(#kpd-flow-1-object-a)"/>
-<path d="M 588,532 L 588,442 Q 588,434 580,434 L 400,434" fill="none" stroke="#5C5C72" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#kpd-flow-1-object-a)"/>
-<path d="M 220,628 L 220,660" fill="none" stroke="#2E69FF" stroke-width="1.6" marker-end="url(#kpd-flow-1-object-aa)"/>
-<path d="M 400,708 L 456,708" fill="none" stroke="#2E69FF" stroke-width="1.6" marker-end="url(#kpd-flow-1-object-aa)"/>
-<rect x="382.0" y="173" width="32" height="16" fill="#FFFFFF"/>
-<text x="398" y="185" text-anchor="middle" class="kf-al">НЕТ</text>
-<rect x="438.5" y="89" width="91" height="16" fill="#FFFFFF"/>
-<text x="484" y="101" text-anchor="middle" class="kf-al">ПОСЛЕ ОПЛАТЫ</text>
-<rect x="235.5" y="247" width="25" height="16" fill="#FFFFFF"/>
-<text x="248" y="259" text-anchor="middle" class="kf-aa">ДА</text>
-<rect x="397.0" y="557" width="32" height="16" fill="#FFFFFF"/>
-<text x="413" y="569" text-anchor="middle" class="kf-al">НЕТ</text>
-<rect x="458.5" y="411" width="71" height="16" fill="#FFFFFF"/>
-<text x="494" y="423" text-anchor="middle" class="kf-al">ИСПРАВИТЬ</text>
-<rect x="235.5" y="635" width="25" height="16" fill="#FFFFFF"/>
-<text x="248" y="647" text-anchor="middle" class="kf-aa">ДА</text>
-<rect x="60" y="92" width="320" height="40" rx="20" fill="#FFFFFF" stroke="#343446" stroke-width="1.2"/>
-<text x="220.0" y="116.5" text-anchor="middle" class="kf-nm" style="fill:#343446">Список объектов в личном кабинете</text>
-<polygon points="220,152 340,196 220,240 100,196" fill="#FFFFFF" stroke="#343446" stroke-width="1.2"/>
-<text x="220" y="200" text-anchor="middle" class="kf-nm">Тариф активен?</text>
-<rect x="456" y="164" width="264" height="96" rx="8" fill="#FFFFFF"/>
-<rect x="456" y="164" width="264" height="96" rx="8" fill="#FFF2F0" stroke="#E8836B" stroke-width="1"/>
-<text x="472" y="190" class="kf-nm">Кнопка «Создать объект» серая</text>
-<text x="472" y="210" class="kf-sb">Нажмите «Посмотреть тарифы»</text>
-<text x="472" y="226" class="kf-sb">и оплатите тариф (раздел 4)</text>
-<rect x="40" y="272" width="360" height="64" rx="8" fill="#FFFFFF"/>
-<rect x="40" y="272" width="360" height="64" rx="8" fill="#FFFFFF" stroke="#343446" stroke-width="1"/>
-<circle cx="62" cy="294" r="11" fill="#FFBE18"/>
-<text x="62" y="298" text-anchor="middle" class="kf-no">1</text>
-<text x="82" y="299" class="kf-nm">Нажмите «Создать объект»</text>
-<rect x="40" y="368" width="360" height="132" rx="8" fill="#FFFFFF"/>
-<rect x="40" y="368" width="360" height="132" rx="8" fill="#FFFFFF" stroke="#343446" stroke-width="1"/>
-<circle cx="62" cy="390" r="11" fill="#FFBE18"/>
-<text x="62" y="394" text-anchor="middle" class="kf-no">2</text>
-<text x="82" y="395" class="kf-nm">Заполните «Данные об объекте»</text>
-<text x="56" y="418" class="kf-sb">Краткое и полное наименование объекта</text>
-<text x="56" y="434" class="kf-sb">Вид строительства и вид объекта</text>
-<text x="56" y="450" class="kf-sb">Этапы строительства (или «Без этапов»)</text>
-<text x="56" y="466" class="kf-sb">Адрес объекта (у линейного — два пункта)</text>
-<text x="56" y="482" class="kf-sb">«Ваша роль в проекте» — заказчик, ГИП</text>
-<polygon points="220,532 370,580 220,628 70,580" fill="#FFFFFF" stroke="#343446" stroke-width="1.2"/>
-<text x="220" y="576" text-anchor="middle" class="kf-nm">Поля заполнены,</text>
-<text x="220" y="592" text-anchor="middle" class="kf-nm">лимит не исчерпан?</text>
-<rect x="456" y="532" width="264" height="96" rx="8" fill="#FFFFFF"/>
-<rect x="456" y="532" width="264" height="96" rx="8" fill="#FFF2F0" stroke="#E8836B" stroke-width="1"/>
-<text x="472" y="558" class="kf-nm">Объект не создан</text>
-<text x="472" y="578" class="kf-sb">Пустые поля подсвечены красным</text>
-<text x="472" y="594" class="kf-sb">или «Количество объектов</text>
-<text x="472" y="610" class="kf-sb">по тарифу закончилось.»</text>
-<rect x="40" y="660" width="360" height="100" rx="8" fill="#FFFFFF"/>
-<rect x="40" y="660" width="360" height="100" rx="8" fill="#FFF6DC" stroke="#FFBE18" stroke-width="2"/>
-<circle cx="62" cy="682" r="11" fill="#343446"/>
-<text x="62" y="686" text-anchor="middle" class="kf-no" style="fill:#fff">3</text>
-<text x="82" y="687" class="kf-nm">Объект создан</text>
-<text x="56" y="710" class="kf-sb">Открывается список объектов, а не объект:</text>
-<text x="56" y="726" class="kf-sb">найдите его и откройте карточку.</text>
-<text x="56" y="742" class="kf-sb">Разделы документации созданы сами</text>
-<rect x="456" y="688" width="264" height="40" rx="20" fill="#343446" stroke="#343446" stroke-width="1.2"/>
-<text x="588.0" y="712.5" text-anchor="middle" class="kf-nm" style="fill:#fff">Дальше: настройка проекта</text>
-<text x="40" y="32" class="kf-ey">KPD ПРОЕКТ · СХЕМА 1 ИЗ 3</text>
-<text x="40" y="64" class="kf-tt">Создание объекта</text>
-<text x="82" y="318" class="kf-sb">кнопка над списком объектов</text>
-</svg></div>
-    <figcaption><b>Рис. 14.</b> Создание объекта. Кнопка <span class="ui">Создать объект</span> работает при действующем тарифе. Разделы документации система создаёт сама — по виду объекта и числу этапов.</figcaption>
-  </figure>
-  <div class="note important"><strong class="lbl">После создания откроется список объектов</strong><p>Система не переходит внутрь нового объекта. Найдите его в списке и откройте карточку, чтобы продолжить настройку.</p></div>
-
-  <h3>Настроить проект</h3>
-  <figure>
-    <div class="flow"><svg class="kf" viewBox="0 0 760 772" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="kpd-flow-2-setup-title kpd-flow-2-setup-desc">
-<title id="kpd-flow-2-setup-title">Настройка проекта в KPD ПРОЕКТ</title>
-<desc id="kpd-flow-2-setup-desc">Что делает ГИП после создания объекта: окно «Настройка проекта», приглашения участников, назначение исполнителей разделов и утверждение сроков, и что в ответ делает приглашённый участник.</desc>
-<defs>
-<marker id="kpd-flow-2-setup-a" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#5C5C72"/></marker>
-<marker id="kpd-flow-2-setup-aa" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2E69FF"/></marker>
-</defs>
-<rect width="760" height="772" fill="#FFFFFF"/>
-<rect x="480" y="84" width="264" height="632" rx="12" fill="#F1F5FF"/>
-<path d="M 246,188 L 246,220" fill="none" stroke="#5C5C72" stroke-width="1.2" marker-end="url(#kpd-flow-2-setup-a)"/>
-<path d="M 246,320 L 246,352" fill="none" stroke="#5C5C72" stroke-width="1.2" marker-end="url(#kpd-flow-2-setup-a)"/>
-<path d="M 246,436 L 246,468" fill="none" stroke="#5C5C72" stroke-width="1.2" marker-end="url(#kpd-flow-2-setup-a)"/>
-<path d="M 246,568 L 246,600" fill="none" stroke="#5C5C72" stroke-width="1.2" marker-end="url(#kpd-flow-2-setup-a)"/>
-<path d="M 436,412 L 500,412" fill="none" stroke="#2E69FF" stroke-width="1.6" marker-end="url(#kpd-flow-2-setup-aa)"/>
-<path d="M 436,500 L 460,500 Q 468,500 468,492 L 468,452 Q 468,444 476,444 L 500,444" fill="none" stroke="#2E69FF" stroke-width="1.6" marker-end="url(#kpd-flow-2-setup-aa)"/>
-<path d="M 612,476 L 612,508" fill="none" stroke="#5C5C72" stroke-width="1.2" marker-end="url(#kpd-flow-2-setup-a)"/>
-<path d="M 612,588 L 612,620" fill="none" stroke="#5C5C72" stroke-width="1.2" marker-end="url(#kpd-flow-2-setup-a)"/>
-<path d="M 500,660 L 436,660" fill="none" stroke="#5C5C72" stroke-width="1.2" marker-end="url(#kpd-flow-2-setup-a)"/>
-<rect x="56" y="120" width="380" height="68" rx="8" fill="#FFFFFF"/>
-<rect x="56" y="120" width="380" height="68" rx="8" fill="#FFFFFF" stroke="#343446" stroke-width="1"/>
-<circle cx="78" cy="142" r="11" fill="#FFBE18"/>
-<text x="78" y="146" text-anchor="middle" class="kf-no">1</text>
-<text x="98" y="147" class="kf-nm">Откройте карточку объекта</text>
-<text x="72" y="170" class="kf-sb">Кнопка «Настройки проекта» в шапке карточки</text>
-<rect x="56" y="220" width="380" height="100" rx="8" fill="#FFFFFF"/>
-<rect x="56" y="220" width="380" height="100" rx="8" fill="#FFF6DC" stroke="#FFBE18" stroke-width="2"/>
-<circle cx="78" cy="242" r="11" fill="#343446"/>
-<text x="78" y="246" text-anchor="middle" class="kf-no" style="fill:#fff">2</text>
-<text x="98" y="247" class="kf-nm">Окно «Настройка проекта»</text>
-<text x="72" y="270" class="kf-sb">«Данные по проекту»: шифр, этапы, сроки</text>
-<text x="72" y="286" class="kf-sb">по договору, организации-исполнители</text>
-<text x="72" y="302" class="kf-sb">Обязательные поля → «Сохранить»</text>
-<rect x="56" y="352" width="380" height="84" rx="8" fill="#FFFFFF"/>
-<rect x="56" y="352" width="380" height="84" rx="8" fill="#FFFFFF" stroke="#343446" stroke-width="1"/>
-<circle cx="78" cy="374" r="11" fill="#FFBE18"/>
-<text x="78" y="378" text-anchor="middle" class="kf-no">3</text>
-<text x="98" y="379" class="kf-nm">Пригласите участников</text>
-<text x="72" y="402" class="kf-sb">«Общая информация»: заказчик, ГИП, ГИС, ГАП;</text>
-<text x="72" y="418" class="kf-sb">вкладка «Наблюдатели»</text>
-<rect x="56" y="468" width="380" height="100" rx="8" fill="#FFFFFF"/>
-<rect x="56" y="468" width="380" height="100" rx="8" fill="#FFFFFF" stroke="#343446" stroke-width="1"/>
-<circle cx="78" cy="490" r="11" fill="#FFBE18"/>
-<text x="78" y="494" text-anchor="middle" class="kf-no">4</text>
-<text x="98" y="495" class="kf-nm">Назначьте исполнителей разделов</text>
-<text x="72" y="518" class="kf-sb">«Проектная документация» → ⋮ у раздела →</text>
-<text x="72" y="534" class="kf-sb">«Назначить исполнителя».</text>
-<text x="72" y="550" class="kf-sb">Лишние разделы выключите переключателем</text>
-<rect x="56" y="600" width="380" height="84" rx="8" fill="#FFFFFF"/>
-<rect x="56" y="600" width="380" height="84" rx="8" fill="#FFFFFF" stroke="#343446" stroke-width="1"/>
-<circle cx="78" cy="622" r="11" fill="#FFBE18"/>
-<text x="78" y="626" text-anchor="middle" class="kf-no">5</text>
-<text x="98" y="627" class="kf-nm">Утвердите сроки разделов</text>
-<text x="72" y="650" class="kf-sb">Срок предлагает исполнитель, ГИП нажимает</text>
-<text x="72" y="666" class="kf-sb">«Утвердить» или «Отклонить»</text>
-<rect x="500" y="380" width="224" height="96" rx="8" fill="#FFFFFF"/>
-<rect x="500" y="380" width="224" height="96" rx="8" fill="#FFFFFF" stroke="#343446" stroke-width="1"/>
-<text x="516" y="406" class="kf-nm">Получает приглашение</text>
-<text x="516" y="426" class="kf-sb">Вкладка «Приглашения»</text>
-<text x="516" y="442" class="kf-sb">Нет аккаунта — придёт письмо</text>
-<text x="516" y="458" class="kf-sb">со ссылкой на регистрацию</text>
-<rect x="500" y="508" width="224" height="80" rx="8" fill="#FFFFFF"/>
-<rect x="500" y="508" width="224" height="80" rx="8" fill="#FFFFFF" stroke="#343446" stroke-width="1"/>
-<text x="516" y="534" class="kf-nm">Принимает приглашение</text>
-<text x="516" y="554" class="kf-sb">«Принять» →</text>
-<text x="516" y="570" class="kf-sb">«Принять приглашение»</text>
-<rect x="500" y="620" width="224" height="80" rx="8" fill="#FFFFFF"/>
-<rect x="500" y="620" width="224" height="80" rx="8" fill="#FFFFFF" stroke="#343446" stroke-width="1"/>
-<text x="516" y="646" class="kf-nm">Предлагает срок раздела</text>
-<text x="516" y="666" class="kf-sb">Исполнитель раздела:</text>
-<text x="516" y="682" class="kf-sb">поле «Введите срок, дни»</text>
-<text x="40" y="32" class="kf-ey">KPD ПРОЕКТ · СХЕМА 2 ИЗ 3</text>
-<text x="40" y="64" class="kf-tt">Настройка проекта</text>
-<text x="56" y="104" class="kf-ln">ГИП ИЛИ ВЛАДЕЛЕЦ ОБЪЕКТА</text>
-<text x="500" y="104" class="kf-ln">ПРИГЛАШЁННЫЙ УЧАСТНИК</text>
-<text x="56" y="744" class="kf-co">Порядок шагов 2–4 система не навязывает. Разделы появляются сами при создании объекта.</text>
-</svg></div>
-    <figcaption><b>Рис. 15.</b> Настройка проекта. Кнопка в шапке карточки называется <span class="ui">Настройки проекта</span>, а окно, которое она открывает, — <span class="ui">Настройка проекта</span>. Приглашение приходит на почту и во вкладку <span class="ui">Приглашения</span>; кто ещё не зарегистрирован, сначала регистрируется по ссылке из письма.</figcaption>
-  </figure>
-  <div class="note tip"><strong class="lbl">Совет</strong><p>Назначить исполнителя раздела — это и есть пригласить инженера: отдельное приглашение ему не нужно.</p></div>
-
-  <h3>Загрузить исходные данные</h3>
-  <figure>
-    <div class="flow"><svg class="kf" viewBox="0 0 760 900" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="kpd-flow-3-idata-title kpd-flow-3-idata-desc">
-<title id="kpd-flow-3-idata-title">Загрузка исходных данных в KPD ПРОЕКТ</title>
-<desc id="kpd-flow-3-idata-desc">Два способа загрузить исходные данные: массовая загрузка PDF через «Нераспознанные» и умное распознавание с кнопкой «Принять», или добавление одного документа сразу в нужную группу.</desc>
-<defs>
-<marker id="kpd-flow-3-idata-a" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#5C5C72"/></marker>
-<marker id="kpd-flow-3-idata-aa" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2E69FF"/></marker>
-</defs>
-<rect width="760" height="900" fill="#FFFFFF"/>
-<path d="M 307,132 L 307,144 Q 307,152 299,152 L 228,152 Q 220,152 220,160 L 220,176" fill="none" stroke="#2E69FF" stroke-width="1.6" marker-end="url(#kpd-flow-3-idata-aa)"/>
-<path d="M 453,132 L 453,144 Q 453,152 461,152 L 572,152 Q 580,152 580,160 L 580,176" fill="none" stroke="#5C5C72" stroke-width="1.2" marker-end="url(#kpd-flow-3-idata-a)"/>
-<path d="M 220,260 L 220,292" fill="none" stroke="#2E69FF" stroke-width="1.6" marker-end="url(#kpd-flow-3-idata-aa)"/>
-<path d="M 220,376 L 220,408" fill="none" stroke="#2E69FF" stroke-width="1.6" marker-end="url(#kpd-flow-3-idata-aa)"/>
-<path d="M 220,492 L 220,524" fill="none" stroke="#2E69FF" stroke-width="1.6" marker-end="url(#kpd-flow-3-idata-aa)"/>
-<path d="M 340,568 L 440,568" fill="none" stroke="#5C5C72" stroke-width="1.2" marker-end="url(#kpd-flow-3-idata-a)"/>
-<path d="M 220,612 L 220,660" fill="none" stroke="#2E69FF" stroke-width="1.6" marker-end="url(#kpd-flow-3-idata-aa)"/>
-<path d="M 556,612 L 556,660" fill="none" stroke="#5C5C72" stroke-width="1.2" marker-end="url(#kpd-flow-3-idata-a)"/>
-<path d="M 700,272 L 700,660" fill="none" stroke="#5C5C72" stroke-width="1.2" marker-end="url(#kpd-flow-3-idata-a)"/>
-<path d="M 380,728 L 380,760" fill="none" stroke="#5C5C72" stroke-width="1.2" marker-end="url(#kpd-flow-3-idata-a)"/>
-<rect x="374.0" y="545" width="32" height="16" fill="#FFFFFF"/>
-<text x="390" y="557" text-anchor="middle" class="kf-al">НЕТ</text>
-<rect x="230.0" y="627" width="104" height="16" fill="#FFFFFF"/>
-<text x="282" y="639" text-anchor="middle" class="kf-aa">ДА · «ПРИНЯТЬ»</text>
-<rect x="160" y="92" width="440" height="40" rx="20" fill="#FFFFFF" stroke="#343446" stroke-width="1.2"/>
-<text x="380.0" y="116.5" text-anchor="middle" class="kf-nm" style="fill:#343446">Карточка объекта → «Исходные данные»</text>
-<rect x="40" y="176" width="360" height="84" rx="8" fill="#FFFFFF"/>
-<rect x="40" y="176" width="360" height="84" rx="8" fill="#FFFFFF" stroke="#343446" stroke-width="1"/>
-<circle cx="62" cy="198" r="11" fill="#FFBE18"/>
-<text x="62" y="202" text-anchor="middle" class="kf-no">1</text>
-<text x="82" y="203" class="kf-nm">«Загрузить документы»</text>
-<text x="56" y="226" class="kf-sb">Окно «Загрузка файла»: только PDF,</text>
-<text x="56" y="242" class="kf-sb">до 500 МБ каждый, можно сразу несколько</text>
-<rect x="40" y="292" width="360" height="84" rx="8" fill="#FFFFFF"/>
-<rect x="40" y="292" width="360" height="84" rx="8" fill="#F1F5FF" stroke="#2E69FF" stroke-width="1"/>
-<circle cx="62" cy="314" r="11" fill="#FFBE18"/>
-<text x="62" y="318" text-anchor="middle" class="kf-no">2</text>
-<text x="82" y="319" class="kf-nm">Файлы лежат в «Нераспознанных»</text>
-<text x="56" y="342" class="kf-sb">Все загруженные файлы ждут здесь.</text>
-<text x="56" y="358" class="kf-sb">Кнопка «Имеются нераспознанные документы»</text>
-<rect x="40" y="408" width="360" height="84" rx="8" fill="#FFFFFF"/>
-<rect x="40" y="408" width="360" height="84" rx="8" fill="#FFF6DC" stroke="#FFBE18" stroke-width="2"/>
-<circle cx="62" cy="430" r="11" fill="#343446"/>
-<text x="62" y="434" text-anchor="middle" class="kf-no" style="fill:#fff">3</text>
-<text x="82" y="435" class="kf-nm">«Умное распознавание документов»</text>
-<text x="56" y="458" class="kf-sb">ИИ предлагает название, дату, автора</text>
-<text x="56" y="474" class="kf-sb">и «Предполагаемый раздел»</text>
-<polygon points="220,524 340,568 220,612 100,568" fill="#FFFFFF" stroke="#343446" stroke-width="1.2"/>
-<text x="220" y="564" text-anchor="middle" class="kf-nm">Предложение</text>
-<text x="220" y="580" text-anchor="middle" class="kf-nm">верное?</text>
-<rect x="440" y="528" width="232" height="84" rx="8" fill="#FFFFFF"/>
-<rect x="440" y="528" width="232" height="84" rx="8" fill="#FFFFFF" stroke="#343446" stroke-width="1"/>
-<text x="456" y="554" class="kf-nm">Поправьте вручную</text>
-<text x="456" y="574" class="kf-sb">«Редактировать» →</text>
-<text x="456" y="590" class="kf-sb">выберите «Группа документов»</text>
-<rect x="440" y="176" width="280" height="96" rx="8" fill="#FFFFFF"/>
-<rect x="440" y="176" width="280" height="96" rx="8" fill="#FFFFFF" stroke="#343446" stroke-width="1"/>
-<text x="456" y="202" class="kf-nm">«+ Добавить документ»</text>
-<text x="456" y="222" class="kf-sb">Внизу нужной группы. Окно</text>
-<text x="456" y="238" class="kf-sb">«Добавление документа»: название,</text>
-<text x="456" y="254" class="kf-sb">группа, гриф и файл</text>
-<rect x="40" y="660" width="680" height="68" rx="8" fill="#FFFFFF"/>
-<rect x="40" y="660" width="680" height="68" rx="8" fill="#F1F5FF" stroke="#2E69FF" stroke-width="1"/>
-<text x="56" y="686" class="kf-nm">Документ лежит в своей группе исходных данных</text>
-<text x="56" y="706" class="kf-sb">Из меню ⋮ его можно направить в раздел документации</text>
-<rect x="40" y="760" width="680" height="84" rx="8" fill="#FFFFFF"/>
-<rect x="40" y="760" width="680" height="84" rx="8" fill="#F7F8FB" stroke="rgba(52,52,70,0.28)" stroke-width="1" stroke-dasharray="5,4"/>
-<text x="56" y="786" class="kf-nm">«Умный анализ документов» (по желанию)</text>
-<text x="56" y="806" class="kf-sb">Проверяет сроки действия. Значок у документа: зелёный — действует,</text>
-<text x="56" y="822" class="kf-sb">жёлтый — есть замечание (например, нет даты), красный — уже не действует</text>
-<text x="40" y="32" class="kf-ey">KPD ПРОЕКТ · СХЕМА 3 ИЗ 3</text>
-<text x="40" y="64" class="kf-tt">Загрузка исходных данных</text>
-<text x="40" y="876" class="kf-co">Загружают ГИП, заказчик и исполнители разделов; наблюдатель только смотрит. Принять распознанное могут ГИП и заказчик.</text>
-</svg></div>
-    <figcaption><b>Рис. 16.</b> Загрузка исходных данных. Через <span class="ui">Загрузить документы</span> можно загрузить сразу несколько файлов, но только PDF и не больше 500 МБ каждый. Один документ любого разрешённого формата удобнее добавить кнопкой <span class="ui">+ Добавить документ</span> прямо в нужную группу.</figcaption>
-  </figure>
-  <div class="note important"><strong class="lbl">Файлы не разложатся по группам сами</strong><p>Всё, что загружено через <span class="ui">Загрузить документы</span>, лежит в <span class="ui">Нераспознанные</span>, пока вы не запустите <span class="ui">Умное распознавание документов</span> и не нажмёте <span class="ui">Принять</span> или <span class="ui">Принять все</span>.</p></div>
-</section>
-
-<!-- ================= 6 ================= -->
 <section class="chapter" id="password">
-  <div class="chapter-head"><span class="chapter-num">6</span><h2>Смена пароля</h2></div>
+  <div class="chapter-head"><span class="chapter-num">5</span><h2>Смена пароля</h2></div>
   <ol class="steps">
     <li>Откройте профиль (нажмите на своё имя внизу меню) и перейдите на вкладку <span class="ui">Управление аккаунтом</span>.</li>
     <li>Введите <b>Старый пароль</b>, затем <b>Новый пароль</b> и <b>Повторите новый пароль</b>. Требования к паролю те же, что при регистрации. Если пароль слишком простой, рядом появится подсказка.</li>
@@ -1027,21 +760,21 @@ footer.end{max-width:1180px;margin:0 auto;padding:0 24px 48px;font-size:13px;col
         <div class="df"><span class="a-btn pri lg">Сохранить</span><span class="a-btn lg">Отменить</span></div>
       </div></div>
     </div>
-    <figcaption><b>Рис. 17.</b> Вкладка «Управление аккаунтом»: смена пароля, выход с этого устройства, выход со всех устройств и удаление аккаунта.</figcaption>
+    <figcaption><b>Рис. 14.</b> Вкладка «Управление аккаунтом»: смена пароля, выход с этого устройства, выход со всех устройств и удаление аккаунта.</figcaption>
   </figure>
   <div class="note important"><strong class="lbl">Важно</strong>
     <p>После смены пароля вы останетесь в аккаунте на этом устройстве, а на всех остальных устройствах вход завершится: там нужно будет войти заново с новым паролем. На почту придёт письмо о смене пароля. Если вы его не меняли, сразу восстановите пароль (раздел 2) и напишите в поддержку.</p>
   </div>
 </section>
 
-<!-- ================= 7 ================= -->
+<!-- ================= 6 ================= -->
 <section class="chapter ch-rd" id="rabochka">
-  <div class="chapter-head"><span class="chapter-num">7</span><h2>Переход в KPD Рабочку</h2></div>
+  <div class="chapter-head"><span class="chapter-num">6</span><h2>Переход в KPD Рабочку</h2></div>
   <div class="prose"><p>KPD Рабочка — сервис для рабочей документации на rd.konstruktorpd.ru. Аккаунт, пароль и тариф в нём те же, что в KPD ПРОЕКТ, повторно входить не нужно.</p></div>
   <ol class="steps">
-    <li>В меню личного кабинета KPD ПРОЕКТ найдите блок <span class="ui">KPD сервисы</span> и нажмите <span class="ui">KPD Рабочка</span> (рис. 18).</li>
+    <li>В меню личного кабинета KPD ПРОЕКТ найдите блок <span class="ui">KPD сервисы</span> и нажмите <span class="ui">KPD Рабочка</span> (рис. 15).</li>
     <li>KPD Рабочка откроется в той же вкладке сразу под вашим аккаунтом.</li>
-    <li>Если в браузере открыто несколько аккаунтов, KPD Рабочка спросит, под каким войти. Выберите нужный (рис. 19). Под другим аккаунтом можно войти кнопкой <span class="ui">Войти под другим аккаунтом</span>.</li>
+    <li>Если в браузере открыто несколько аккаунтов, KPD Рабочка спросит, под каким войти. Выберите нужный (рис. 16). Под другим аккаунтом можно войти кнопкой <span class="ui">Войти под другим аккаунтом</span>.</li>
     <li>Чтобы вернуться, в меню KPD Рабочки откройте <span class="ui">KPD сервисы</span> и нажмите <span class="ui">KPD ПРОЕКТ</span>. Кнопка «Назад» в браузере тоже работает.</li>
   </ol>
   <div class="pair">
@@ -1058,7 +791,7 @@ footer.end{max-width:1180px;margin:0 auto;padding:0 24px 48px;font-size:13px;col
         </aside>
       </div>
     </div>
-    <figcaption><b>Рис. 18.</b> Пункт «KPD Рабочка» в блоке «KPD сервисы» меню KPD ПРОЕКТ.</figcaption>
+    <figcaption><b>Рис. 15.</b> Пункт «KPD Рабочка» в блоке «KPD сервисы» меню KPD ПРОЕКТ.</figcaption>
   </figure>
   <figure>
     <div class="win"><div class="bar"><i></i><i></i><i></i><span>rd.konstruktorpd.ru</span></div>
@@ -1072,7 +805,7 @@ footer.end{max-width:1180px;margin:0 auto;padding:0 24px 48px;font-size:13px;col
         <div style="margin-top:12px;font-size:13px" class="a-link">Войти под другим аккаунтом</div>
       </div></div>
     </div>
-    <figcaption><b>Рис. 19.</b> Выбор аккаунта при переходе. Если аккаунт один, вопрос звучит как «Продолжить как Анна Смирнова?».</figcaption>
+    <figcaption><b>Рис. 16.</b> Выбор аккаунта при переходе. Если аккаунт один, вопрос звучит как «Продолжить как Анна Смирнова?».</figcaption>
   </figure>
   </div>
   <figure>
@@ -1095,19 +828,19 @@ footer.end{max-width:1180px;margin:0 auto;padding:0 24px 48px;font-size:13px;col
         </div>
       </div>
     </div>
-    <figcaption><b>Рис. 20.</b> KPD Рабочка открыта под тем же аккаунтом. Меню устроено так же, обратный переход — в блоке «KPD сервисы».</figcaption>
+    <figcaption><b>Рис. 17.</b> KPD Рабочка открыта под тем же аккаунтом. Меню устроено так же, обратный переход — в блоке «KPD сервисы».</figcaption>
   </figure>
   <div class="note tip"><strong class="lbl">Совет</strong><p>Если появилось сообщение «Не удалось войти в KPD Рабочку», нажмите <span class="ui">Повторить</span>. Не помогло — нажмите <span class="ui">Войти вручную</span> и войдите той же почтой и паролем, что в KPD ПРОЕКТ.</p></div>
 </section>
 
-<!-- ================= 8 ================= -->
+<!-- ================= 7 ================= -->
 <section class="chapter ch-dark" id="devices">
-  <div class="chapter-head"><span class="chapter-num">8</span><h2>Выход со всех устройств и передача объектов</h2></div>
+  <div class="chapter-head"><span class="chapter-num">7</span><h2>Выход со всех устройств и передача объектов</h2></div>
   <h3 style="margin-top:0">Выйти на одном или на всех устройствах</h3>
-  <div class="prose"><p>Обе кнопки находятся в профиле на вкладке <span class="ui">Управление аккаунтом</span> (рис. 17).</p>
+  <div class="prose"><p>Обе кнопки находятся в профиле на вкладке <span class="ui">Управление аккаунтом</span> (рис. 14).</p>
     <ul>
       <li><span class="ui">Выйти</span> в блоке «Выйти из аккаунта» — выход только на этом устройстве.</li>
-      <li><span class="ui">Выйти со всех устройств</span> — выход везде: на всех компьютерах и телефонах, в KPD ПРОЕКТ и в KPD Рабочке, в том числе на этом устройстве. Ссылки и QR-коды для входа перестанут работать. Подтвердите действие кнопкой <span class="ui">Выйти везде</span> (рис. 21).</li>
+      <li><span class="ui">Выйти со всех устройств</span> — выход везде: на всех компьютерах и телефонах, в KPD ПРОЕКТ и в KPD Рабочке, в том числе на этом устройстве. Ссылки и QR-коды для входа перестанут работать. Подтвердите действие кнопкой <span class="ui">Выйти везде</span> (рис. 18).</li>
     </ul>
   </div>
   <div class="note tip"><strong class="lbl">Совет</strong><p>Пользуйтесь кнопкой «Выйти со всех устройств», если потеряли телефон или входили с чужого компьютера.</p></div>
@@ -1119,16 +852,16 @@ footer.end{max-width:1180px;margin:0 auto;padding:0 24px 48px;font-size:13px;col
         <div class="ft"><span class="a-btn">Отмена</span><span class="a-btn pri">Выйти везде</span></div>
       </div></div>
     </div>
-    <figcaption><b>Рис. 21.</b> Подтверждение выхода со всех устройств.</figcaption>
+    <figcaption><b>Рис. 18.</b> Подтверждение выхода со всех устройств.</figcaption>
   </figure>
 
   <h3>Передать объект другому человеку</h3>
   <div class="prose"><p>Владелец может передать свой объект коллеге: тот станет новым владельцем, а объект перейдёт к нему вместе с документацией, файлами и командой. Получатель должен быть зарегистрирован в KPD.</p></div>
   <ol class="steps">
-    <li>В списке объектов нажмите <b>⋯</b> на карточке своего объекта и выберите <span class="ui">Передать объект</span> (рис. 22).</li>
+    <li>В списке объектов нажмите <b>⋯</b> на карточке своего объекта и выберите <span class="ui">Передать объект</span> (рис. 19).</li>
     <li>Укажите почту будущего владельца и нажмите <span class="ui">Отправить предложение</span>.</li>
     <li>Появится сообщение «Предложение отправлено». Ответ даётся в течение 7 дней. До ответа объект остаётся вашим, а в меню объекта вместо «Передать объект» будет пункт <span class="ui">Отменить передачу</span>.</li>
-    <li>Получатель увидит предложение во вкладке <span class="ui">Приглашения</span> и получит письмо. Он нажимает <span class="ui">Принять</span> или <span class="ui">Отклонить</span> (рис. 23).</li>
+    <li>Получатель увидит предложение во вкладке <span class="ui">Приглашения</span> и получит письмо. Он нажимает <span class="ui">Принять</span> или <span class="ui">Отклонить</span> (рис. 20).</li>
     <li>После принятия объект появится у нового владельца во вкладке <span class="ui">Мои объекты</span>. Вы останетесь в команде объекта со своими ролями.</li>
   </ol>
   <div class="pair">
@@ -1147,7 +880,7 @@ footer.end{max-width:1180px;margin:0 auto;padding:0 24px 48px;font-size:13px;col
         </div>
       </div>
     </div>
-    <figcaption><b>Рис. 22.</b> Меню объекта и окно передачи.</figcaption>
+    <figcaption><b>Рис. 19.</b> Меню объекта и окно передачи.</figcaption>
   </figure>
   <figure>
     <div class="win"><div class="bar"><i></i><i></i><i></i><span>konstruktorpd.ru/lk</span></div>
@@ -1160,7 +893,7 @@ footer.end{max-width:1180px;margin:0 auto;padding:0 24px 48px;font-size:13px;col
         </div>
       </div>
     </div>
-    <figcaption><b>Рис. 23.</b> Так предложение видит получатель во вкладке «Приглашения».</figcaption>
+    <figcaption><b>Рис. 20.</b> Так предложение видит получатель во вкладке «Приглашения».</figcaption>
   </figure>
   </div>
   <div class="note important"><strong class="lbl">Важно</strong><p>Принятый объект займёт место в тарифе нового владельца, а его файлы — место на его диске. Если получатель отказался или не ответил за 7 дней, объект остаётся у прежнего владельца. Чтобы не раскрывать, кто зарегистрирован в KPD, сообщение об отправке одинаковое для любой почты: проверьте адрес перед отправкой.</p></div>
@@ -1169,13 +902,13 @@ footer.end{max-width:1180px;margin:0 auto;padding:0 24px 48px;font-size:13px;col
   <div class="prose"><p>Если вы участник, а не владелец, откройте вкладку <span class="ui">Где участвую</span>, нажмите <b>⋯</b> на карточке и выберите <span class="ui">Отменить участие</span>. Вы потеряете роли и доступ к объекту, а ваши разделы останутся в проекте, пока не назначат замену. Вернуться можно только по новому приглашению.</p></div>
 </section>
 
-<!-- ================= 9 ================= -->
+<!-- ================= 8 ================= -->
 <section class="chapter ch-dark" id="delete">
-  <div class="chapter-head"><span class="chapter-num">9</span><h2>Удаление и восстановление аккаунта</h2></div>
+  <div class="chapter-head"><span class="chapter-num">8</span><h2>Удаление и восстановление аккаунта</h2></div>
   <div class="prose"><p>Удалить аккаунт можно в любой момент. Первые 7 дней аккаунт только ждёт удаления, и его можно вернуть.</p></div>
 
   <h3 style="margin-top:12px">Сначала уберите свои объекты</h3>
-  <div class="prose"><p>Удалить аккаунт можно, только когда у вас не осталось своих объектов (вкладка <span class="ui">Мои объекты</span>). Каждый из них нужно удалить или передать коллеге (раздел 8). Объект, по которому вы отправили предложение передачи, всё ещё считается вашим, пока получатель его не примет. Пока свои объекты есть, вместо удаления появится подсказка (рис. 24).</p></div>
+  <div class="prose"><p>Удалить аккаунт можно, только когда у вас не осталось своих объектов (вкладка <span class="ui">Мои объекты</span>). Каждый из них нужно удалить или передать коллеге (раздел 7). Объект, по которому вы отправили предложение передачи, всё ещё считается вашим, пока получатель его не примет. Пока свои объекты есть, вместо удаления появится подсказка (рис. 21).</p></div>
   <figure>
     <div class="win"><div class="bar"><i></i><i></i><i></i><span>konstruktorpd.ru/lk</span></div>
       <div class="app" style="min-height:0;display:grid;place-items:center;padding:20px;background:#8a8f99"><div class="modal" style="max-width:460px">
@@ -1185,15 +918,15 @@ footer.end{max-width:1180px;margin:0 auto;padding:0 24px 48px;font-size:13px;col
         <div class="ft"><span class="a-btn">Отмена</span><span class="a-btn pri">Проверить ещё раз</span></div>
       </div></div>
     </div>
-    <figcaption><b>Рис. 24.</b> Удалить аккаунт пока нельзя: остался свой объект. Уберите его и нажмите «Проверить ещё раз».</figcaption>
+    <figcaption><b>Рис. 21.</b> Удалить аккаунт пока нельзя: остался свой объект. Уберите его и нажмите «Проверить ещё раз».</figcaption>
   </figure>
 
   <h3>Как удалить аккаунт</h3>
   <ol class="steps">
-    <li>Откройте профиль, вкладку <span class="ui">Управление аккаунтом</span>, и в блоке «Удаление аккаунта» нажмите <span class="ui">Удалить аккаунт</span> (рис. 17).</li>
-    <li>Прочитайте, что произойдёт, и нажмите <span class="ui">Далее</span> (рис. 25).</li>
+    <li>Откройте профиль, вкладку <span class="ui">Управление аккаунтом</span>, и в блоке «Удаление аккаунта» нажмите <span class="ui">Удалить аккаунт</span> (рис. 14).</li>
+    <li>Прочитайте, что произойдёт, и нажмите <span class="ui">Далее</span> (рис. 22).</li>
     <li>Подтвердите удаление кодом из письма: он придёт на почту аккаунта.</li>
-    <li>Нажмите <span class="ui">Удалить аккаунт</span>. Появится окно <span class="ui">Аккаунт удаляется</span> с датой удаления (рис. 26). Вы сразу выйдете из аккаунта на всех устройствах.</li>
+    <li>Нажмите <span class="ui">Удалить аккаунт</span>. Появится окно <span class="ui">Аккаунт удаляется</span> с датой удаления (рис. 23). Вы сразу выйдете из аккаунта на всех устройствах.</li>
   </ol>
   <div class="pair">
   <figure>
@@ -1212,7 +945,7 @@ footer.end{max-width:1180px;margin:0 auto;padding:0 24px 48px;font-size:13px;col
         <div class="ft"><span class="a-btn">Отмена</span><span class="a-btn pri">Далее</span></div>
       </div></div>
     </div>
-    <figcaption><b>Рис. 25.</b> Первый шаг: что произойдёт после удаления.</figcaption>
+    <figcaption><b>Рис. 22.</b> Первый шаг: что произойдёт после удаления.</figcaption>
   </figure>
   <figure>
     <div class="win"><div class="bar"><i></i><i></i><i></i><span>konstruktorpd.ru/lk</span></div>
@@ -1227,15 +960,15 @@ footer.end{max-width:1180px;margin:0 auto;padding:0 24px 48px;font-size:13px;col
           <div class="ft"><span class="a-btn pri">Понятно</span></div></div>
       </div>
     </div>
-    <figcaption><b>Рис. 26.</b> Второй шаг — код из письма — и итоговое окно. Даты условные.</figcaption>
+    <figcaption><b>Рис. 23.</b> Второй шаг — код из письма — и итоговое окно. Даты условные.</figcaption>
   </figure>
   </div>
-  <div class="note important"><strong class="lbl">Важно: деньги за тариф</strong><p>Оплаченный, но не использованный период тарифа автоматически не возвращается. Если хотите вернуть деньги, напишите в поддержку до удаления аккаунта (раздел 10).</p></div>
+  <div class="note important"><strong class="lbl">Важно: деньги за тариф</strong><p>Оплаченный, но не использованный период тарифа автоматически не возвращается. Если хотите вернуть деньги, напишите в поддержку до удаления аккаунта (раздел 9).</p></div>
 
   <h3>Какие письма придут</h3>
   <div class="prose"><ul>
     <li><b>«Код для удаления аккаунта KPD»</b> — код для второго шага. Если удаление запрашивали не вы, никому не сообщайте код и смените пароль.</li>
-    <li><b>«Аккаунт KPD будет удалён»</b> — сразу после подтверждения. В письме дата удаления и напоминание, что все сеансы завершены. Передумали — войдите до этой даты и нажмите «Восстановить» (рис. 28).</li>
+    <li><b>«Аккаунт KPD будет удалён»</b> — сразу после подтверждения. В письме дата удаления и напоминание, что все сеансы завершены. Передумали — войдите до этой даты и нажмите «Восстановить» (рис. 25).</li>
     <li><b>«Аккаунт KPD восстановлен»</b> — если вы восстановили аккаунт.</li>
     <li>Владелец и ГИП объектов, где вы участвуете, получат письмо «Участник удаляет аккаунт»: ваши разделы, файлы и подписи в их объекте остаются.</li>
   </ul></div>
@@ -1243,7 +976,7 @@ footer.end{max-width:1180px;margin:0 auto;padding:0 24px 48px;font-size:13px;col
   <h3>Как восстановить аккаунт в течение 7 дней</h3>
   <ol class="steps">
     <li>Войдите как обычно: на сайте konstruktorpd.ru, в личном кабинете или через Яндекс или VK.</li>
-    <li>Появится окно <span class="ui">Ваш аккаунт будет удалён ДД.ММ. Восстановить?</span> (рис. 27).</li>
+    <li>Появится окно <span class="ui">Ваш аккаунт будет удалён ДД.ММ. Восстановить?</span> (рис. 24).</li>
     <li>Нажмите <span class="ui">Восстановить</span>. Аккаунт снова заработает как раньше, на почту придёт письмо «Аккаунт KPD восстановлен».</li>
   </ol>
   <div class="prose"><p>Кнопка <span class="ui">Нет, выйти</span> оставит аккаунт в очереди на удаление. Пока аккаунт ждёт удаления, зарегистрироваться заново на ту же почту нельзя: сайт предложит войти и восстановить аккаунт.</p></div>
@@ -1259,7 +992,7 @@ footer.end{max-width:1180px;margin:0 auto;padding:0 24px 48px;font-size:13px;col
         </div></div>
       </div>
     </div>
-    <figcaption style="position:relative"><b>Рис. 27.</b> Окно восстановления при входе на сайте. То же окно появляется при входе в личном кабинете.</figcaption>
+    <figcaption style="position:relative"><b>Рис. 24.</b> Окно восстановления при входе на сайте. То же окно появляется при входе в личном кабинете.</figcaption>
   </figure>
   <figure>
     <div class="win"><div class="bar"><i></i><i></i><i></i><span>Почта</span></div>
@@ -1274,7 +1007,7 @@ footer.end{max-width:1180px;margin:0 auto;padding:0 24px 48px;font-size:13px;col
         </div>
       </div>
     </div>
-    <figcaption><b>Рис. 28.</b> Письмо о предстоящем удалении. Дата условная.</figcaption>
+    <figcaption><b>Рис. 25.</b> Письмо о предстоящем удалении. Дата условная.</figcaption>
   </figure>
   </div>
 
@@ -1287,9 +1020,9 @@ footer.end{max-width:1180px;margin:0 auto;padding:0 24px 48px;font-size:13px;col
   <div class="note tip"><strong class="lbl">Совет</strong><p>Если передумали, не откладывайте: войдите и нажмите «Восстановить», пока не прошло 7 дней.</p></div>
 </section>
 
-<!-- ================= 10 ================= -->
+<!-- ================= 9 ================= -->
 <section class="chapter" id="faq">
-  <div class="chapter-head"><span class="chapter-num">10</span><h2>Частые вопросы и поддержка</h2></div>
+  <div class="chapter-head"><span class="chapter-num">9</span><h2>Частые вопросы и поддержка</h2></div>
   <details><summary>Нужен ли отдельный аккаунт для KPD Рабочки?</summary><div>Нет. Аккаунт, почта и пароль общие для KPD ПРОЕКТ и KPD Рабочки. Переходите между ними через блок «KPD сервисы» в меню.</div></details>
   <details><summary>Можно ли войти по номеру телефона?</summary><div>Нет, вход и регистрация — по электронной почте. Ещё можно войти через Яндекс, VK или по QR-коду. Телефон можно указать и подтвердить в профиле.</div></details>
   <details><summary>Не приходит код на почту</summary><div>Подождите пару минут и проверьте папку «Спам». Убедитесь, что адрес введён без ошибок. Когда закончится таймер, нажмите «Отправить повторно». Если письма всё равно нет, напишите в поддержку.</div></details>
@@ -1298,7 +1031,7 @@ footer.end{max-width:1180px;margin:0 auto;padding:0 24px 48px;font-size:13px;col
   <details><summary>Оплата не прошла</summary><div>Появится сообщение «Произошла ошибка оплаты». Чаще всего неверно введены данные карты или временно не отвечает банк. Проверьте данные и попробуйте позже. Если не получается, напишите в поддержку.</div></details>
   <details><summary>Можно ли оплатить по счёту для организации?</summary><div>Сейчас тариф оплачивается банковской картой. С вопросами об оплате пишите в поддержку.</div></details>
   <details><summary>Где взять промокод?</summary><div>Промокоды выдаёт служба поддержки. Если вас пригласили по ссылке с промокодом, он подставится в окне оплаты сам.</div></details>
-  <details><summary>Почему кнопка «Удалить аккаунт» не удаляет аккаунт?</summary><div>У вас остались свои объекты. Удалите их или передайте коллегам и нажмите «Проверить ещё раз». Подробнее — в разделе 9.</div></details>
+  <details><summary>Почему кнопка «Удалить аккаунт» не удаляет аккаунт?</summary><div>У вас остались свои объекты. Удалите их или передайте коллегам и нажмите «Проверить ещё раз». Подробнее — в разделе 8.</div></details>
   <details><summary>Я удалил аккаунт по ошибке</summary><div>В течение 7 дней просто войдите и нажмите «Восстановить» — всё вернётся как было.</div></details>
   <details><summary>Сайт тёмный, а мне удобнее светлый</summary><div>В шапке konstruktorpd.ru есть переключатель темы (солнце и луна) рядом с кнопкой «Регистрация / Вход».</div></details>
 
